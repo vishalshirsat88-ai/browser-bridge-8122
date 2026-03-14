@@ -1,0 +1,20 @@
+html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Browser Bridge - Log in</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Log in to Browser Bridge</h1>
+    <form method="POST">
+        <input type="email" name="email" placeholder="Email">
+        <input type="password" name="password" placeholder="Password">
+        <button type="submit">Log in</button>
+    </form>
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+</body>
+</html>
+
